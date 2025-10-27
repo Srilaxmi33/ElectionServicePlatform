@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="~{base::layout(~{::section})}">
+<head>
+	<meta charset="UTF-8" />
+	<title>Document</title>
+</head>
+<body>
+	<section class = "center">
+	
+
+		<div th:if=${session.msg}>
+			<h3 th:text="${session.msg}" style="color:red"></h3>
+   		
+   		<div th:text="${@sessionUtilityBean.removeVerificationMessageFromSession()}"></div>
+   		</div>
+   		
+   		<div class="about-container">
+  <h2>About Us</h2>
+  <p>
+    Welcome to our <span class="highlight">Online Voting System</span> – a secure and reliable platform designed to modernize and streamline the election process. 
+    Our mission is to provide a transparent and accessible way for everyone to participate in democratic decision-making from anywhere, at any time.
+  </p>
+  <p>
+    This platform ensures <span class="highlight">fairness, real-time result tracking</span>, and a user-friendly interface that caters to both voters and administrators.
+    With features like OTP verification, encrypted data, and user authentication, we prioritize the integrity and security of your vote.
+  </p>
+  <p>
+    We believe that technology can empower individuals and strengthen communities by making every voice count. 
+    Join us in building a smarter, more inclusive voting experience.
+  </p>
+</div>
+
+
+	<br>	
+	</section>
+</body>
+</html>

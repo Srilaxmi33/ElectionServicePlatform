@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="~{base::layout(~{::section})}">
+<head>
+	<meta charset="UTF-8" />
+	<title>Document</title>
+	
+	<style>
+
+</style>
+	
+</head>
+<body>
+	<section class="center">
+			
+		<h1>New Voter Registration</h1>
+		
+		<div th:if=${session.msg}>
+			<h3 th:text="${session.msg}" style="color:red"></h3>
+			<th:block th:text="${#session.removeAttribute('msg')}"></th:block>
+   		</div>
+   		
+   		
+    	
+		<form class="signup-form" th:action="@{/createuser}" method="post">
+	
+			
+			<input type = "text" name = "name" placeholder="Enter Your User Name" required><br><br>
+			
+			<input type = "password" name= "password" placeholder="Enter Your Password" required><br><br>
+			
+			<input type = "text" name= "email" placeholder="Enter Your Email Id" required><br><br>
+			
+			<input type = "number" name= "ID" placeholder="Enter Your ID" required><br><br>
+			
+			
+			<input type = "submit" value="Signup">
+			
+		
+		</form>
+		
+		
+		
+		<br>
+	
+	
+	</section>
+</body>
+</html>
